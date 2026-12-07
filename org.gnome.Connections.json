@@ -33,8 +33,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.gnome.org/sources/gtk-vnc/1.6/gtk-vnc-1.6.0.tar.xz",
-                    "sha256": "0e1a1023f191a842e994e5d10053bbe0e76d5f5fb9ec2eb525e2f8fdea57347f",
+                    "url": "https://download.gnome.org/sources/gtk-vnc/1.6/gtk-vnc-1.6.1.tar.xz",
+                    "sha256": "a9ebc78e6d662c71ace0acb950b0bfa096e2d37427f7d7f81aac2d2ce96f8da4",
                     "x-checker-data": {
                         "type": "gnome",
                         "name": "gtk-vnc"
@@ -212,8 +212,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://pub.freerdp.com/releases/freerdp-3.34.1.tar.xz",
-                    "sha256": "147b51777d32ba3ca6ced850b859b15db5582af97cd25b54d638d03216dc5216",
+                    "url": "https://pub.freerdp.com/releases/freerdp-3.34.2.tar.xz",
+                    "sha256": "85fbae2b728b7cde64c284e1d12750df3c5bd09c7afb2856c1ce24710bf2cafd",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 10442,
